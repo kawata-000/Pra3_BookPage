@@ -27,6 +27,8 @@ DEBUG = True
 
 ALLOWED_HOSTS = []
 
+LOGIN_URL = "login_view"
+LOGOUT_REDIRECT_URL = "login_view"
 
 # Application definition
 
@@ -55,7 +57,7 @@ ROOT_URLCONF = 'myproject.urls'
 TEMPLATES = [
     {
         'BACKEND': 'django.template.backends.django.DjangoTemplates',
-        'DIRS': [],
+        'DIRS': [BASE_DIR / "myproject/templates"],
         'APP_DIRS': True,
         'OPTIONS': {
             'context_processors': [
